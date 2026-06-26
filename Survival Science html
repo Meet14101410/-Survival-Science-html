@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Survival Science</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game">
+    <h1>🧬 Survival Science</h1>
+    <p>Answer biology questions and survive!</p>
+
+    <div id="question">Loading...</div>
+    <button onclick="checkAnswer(true)">True</button>
+    <button onclick="checkAnswer(false)">False</button>
+
+    <p id="score">Score: 0</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

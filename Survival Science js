@@ -1,0 +1,27 @@
+const questions = [
+  { q: "Plants make food by photosynthesis.", a: true },
+  { q: "The heart is part of the digestive system.", a: false },
+  { q: "DNA carries genetic information.", a: true }
+];
+
+let i = 0, score = 0;
+
+function loadQuestion() {
+  document.getElementById("question").textContent = questions[i].q;
+}
+
+function checkAnswer(ans) {
+  if (ans === questions[i].a) score++;
+  i++;
+
+  if (i < questions.length) {
+    loadQuestion();
+  } else {
+    document.getElementById("question").textContent =
+      `Game Over! Final Score: ${score}/${questions.length}`;
+  }
+
+  document.getElementById("score").textContent = `Score: ${score}`;
+}
+
+loadQuestion();

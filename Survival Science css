@@ -1,0 +1,31 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#dff6e4;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.game{
+  background:#fff;
+  padding:20px;
+  text-align:center;
+  border-radius:10px;
+  box-shadow:0 0 10px #999;
+}
+
+button{
+  margin:10px;
+  padding:10px 20px;
+  border:none;
+  border-radius:5px;
+  background:#28a745;
+  color:#fff;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#218838;
+}
